@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+resized_train/
+sample/
+*.csv
+
+# Models
+*.h5
+*.hdf5
+
+# System
+.DS_Store
